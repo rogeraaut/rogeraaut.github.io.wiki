@@ -1,9 +1,8 @@
-Welcome to the rogeraaut.github.io wiki!
+### Welcome to the rogeraaut.github.io wiki!
 
-sectors / desks roster
+#### sectors / desks roster
 
-sw-dev frontend arch :desk 
-
+- sw-dev frontend arch :desk 
 
 ---
 
