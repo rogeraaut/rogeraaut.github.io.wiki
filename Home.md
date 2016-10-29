@@ -8,4 +8,4 @@ sw-dev frontend arch :desk
 ---
 
 exper-sect :github :editor colon-syms
- sampling: 👍 🍰 
+- sampling: 👍 🍰 
